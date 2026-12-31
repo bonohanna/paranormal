@@ -1,0 +1,1 @@
+uniform mat4 uVP; uniform vec3 uP,uR; uniform float uS; out vec2 vU; void main(){vec2 p=vec2(float(gl_VertexID&1),float(gl_VertexID>>1));vU=p;gl_Position=uVP*vec4(uP+uR*(p.x-.5)*uS*.95+vec3(0,1,0)*(p.y*1.55-.14)*uS,1.);}
